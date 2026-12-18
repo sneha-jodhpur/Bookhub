@@ -1,0 +1,16 @@
+{
+	"name": "BookhubDataFactory",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "55498319-fa06-439f-b468-e0617c69fa99",
+		"tenantId": "08b4b091-4d2f-4641-bd90-941743b5601c"
+	}
+}
